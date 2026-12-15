@@ -6,10 +6,6 @@ workers_dev = true
 [observability]
 enabled = true
 
-[[routes]]
-pattern = "${CUSTOM_DOMAIN}"
-custom_domain = true
-
 [[d1_databases]]
 binding = "db"
 database_name = "cloud-mail"
